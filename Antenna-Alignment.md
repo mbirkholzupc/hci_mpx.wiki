@@ -16,6 +16,7 @@ Related projects: [Quick-deploy Positioners](https://www.cambiumnetworks.com/pro
   * Real-time feedback of signal strength
   * Real-time feedback of signal strength+angle
   * Heat-map (possible improvements: incorporate knowledge of antenna patterns, propose where the user should search to scan ideal amount of space)
+![Heat Map](https://github.com/mbirkholzupc/hci_mpx/wiki/images/heatmap.png)
 
 ## Particular Concerns
 The following issues should be taken into account by a full-featured antenna alignment GUI:
