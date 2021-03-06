@@ -4,3 +4,5 @@
   * [Antenna Alignment](https://github.com/mbirkholzupc/hci_mpx/wiki/Antenna-Alignment)
 * Meeting Minutes
   * [Meeting Minutes: 26 Feb](https://github.com/mbirkholzupc/hci_mpx/wiki/Meeting-Minutes:-26-Feb)
+* Resources
+  * [Android App development with Python](https://github.com/mbirkholzupc/hci_mpx/wiki/Android-App-development-in-Python)
