@@ -26,4 +26,4 @@ This is a list of online tutorials and resources that might be useful to start d
 * [KivyMD Wiki](https://github.com/kivymd/KivyMD/wiki)
 * [KivyMD Documentation](https://kivymd.readthedocs.io/en/latest/getting-started/)
 * [KivyMD Tutorials](https://www.youtube.com/watch?v=kRWtSkIYPFI&list=PLy5hjmUzdc0nMkzhphsqgPCX62NFhkell&index=1)
-
+* [Kivy Coder - new videos!](https://kivycoder.com/)
