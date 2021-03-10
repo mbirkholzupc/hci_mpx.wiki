@@ -32,3 +32,24 @@ The following issues should be taken into account by a full-featured antenna ali
  * Language for prototype application is likely python, possibly Java/C++ (particularly if we need to run on Android device)
  * Defining a good workflow between user and computer(s) is the key, whether or not we are able to get anything working with real hardware. We should be able to have a very interesting demo even with just simulated data.
  * There may be some interesting AI techniques to apply to heat-map generation (basically a regression problem). It could be very interesting from an HCI perspective to let the model request data points that it wants the user to capture in order to achieve a certain level of confidence that the best value it sees is the global optimum.
+
+## Other Notes
+User base:
+ * New HAM Radio Operators
+ * Software Engineers who are inspired to try projects from hackaday building receivers
+ * Non-RF Engineers on field tests
+ * Technicians on field tests
+
+Ideas:
+ * Reference material for learning
+ * Links to resources
+ * dBm to mW calculator
+ * wavelength calculator
+ * Reference material for frequency bands
+ * Amplitude/power calculator
+ * Free Space Propagation Loss calculator
+ * Fresnel Zone calculator
+ * Doppler shift calculator
+ * Line of Sight Calculator
+ * Utility to look up position of/angle to ISS or NOAA satellites
+
