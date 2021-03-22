@@ -8,4 +8,6 @@
   * [Android App development with Python](https://github.com/mbirkholzupc/hci_mpx/wiki/Android-App-development-in-Python)
   * [Material Design Guidelines](https://material.io/design/guidelines-overview)
   * [Mockflow (Wireframing app)](https://www.mockflow.com/)
+  * [Draw.io, a.k.a. diagrams.net (Wireframing app)](https://draw.io/)
+  * [Pencil Project, open source Wireframing app](https://pencil.evolus.vn/)
   * [RF Resources](https://github.com/mbirkholzupc/hci_mpx/wiki/RF-Resources)
